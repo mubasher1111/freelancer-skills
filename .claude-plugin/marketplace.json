@@ -1,0 +1,15 @@
+{
+  "name": "zexcart-freelancer",
+  "description": "Claude plugins for freelancers, by ZexCart",
+  "owner": {
+    "name": "ZexCart",
+    "url": "https://zexcart.site"
+  },
+  "plugins": [
+    {
+      "name": "freelancer-skills",
+      "source": "./plugins/freelancer-skills",
+      "description": "Freelancer skills for Claude: winning proposals, project quotes with platform fees, clear project scopes, client progress updates and difficult client messages"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "freelancer-skills",
+  "displayName": "Freelancer Skills",
+  "version": "1.0.0",
+  "description": "Freelancer skills for Claude: write winning proposals, price projects with Upwork/Fiverr fees and PKR take-home, write clear project scopes, send client progress updates, and handle follow-ups, late payments and scope creep",
+  "author": {
+    "name": "ZexCart",
+    "url": "https://zexcart.site"
+  },
+  "homepage": "https://zexcart.site/freelancer-skills/",
+  "repository": "https://github.com/mubasher1111/freelancer-skills",
+  "license": "MIT",
+  "keywords": ["freelance", "upwork", "fiverr", "proposal", "quotation", "client-communication", "pakistan"]
+}
